@@ -13,4 +13,4 @@ Managing production database schema evolution with Alembic migrations, beyond ad
 Prompt architecture and strategy versioning for multi-strategy AI agents
 
 ### 📊 GitHub Stats
-![Samruddhi Sonare's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ssonare&show_icons=true&theme=default)
+![Samruddhi Sonare's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ssonare&show_icons=true&include_all_commits=true&theme=default)
