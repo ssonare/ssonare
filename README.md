@@ -11,3 +11,6 @@
 Designing deterministic safety layers (risk policies, schema validation) to keep LLM-driven decisions predictable rather than trusting model output alone
 Managing production database schema evolution with Alembic migrations, beyond ad-hoc patching scripts
 Prompt architecture and strategy versioning for multi-strategy AI agents
+
+### 📊 GitHub Stats
+![Samruddhi Sonare's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ssonare&show_icons=true&theme=default)
